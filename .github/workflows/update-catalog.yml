@@ -1,0 +1,86 @@
+name: Update PS5 Payload Catalog
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "sources.json"
+      - "icons/**"
+      - "scripts/**"
+      - ".github/workflows/update-catalog.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow for icon optimization
+        run: python -m pip install --upgrade "pillow>=11,<13"
+
+      - name: Setup GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Build payloads.json and icons.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PLDMGR_OUT_DIR: site
+          PLDMGR_SITE_URL: ${{ steps.pages.outputs.base_url }}
+          PLDMGR_PREV_CATALOG_URL: ${{ steps.pages.outputs.base_url }}/payloads.json
+          PLDMGR_PREV_ICONS_URL: ${{ steps.pages.outputs.base_url }}/icons.json
+        run: python scripts/build_catalog.py
+
+      - name: Validate generated JSON schema
+        run: |
+          python - <<'PY'
+          import json, re
+          from pathlib import Path
+          cat = json.loads(Path("site/payloads.json").read_text(encoding="utf-8"))
+          assert cat.get("name") and isinstance(cat.get("payloads"), list) and cat["payloads"]
+          seen = set()
+          for p in cat["payloads"]:
+              assert re.fullmatch(r"[a-z0-9._-]+", p["id"]) and p["id"] != "pldmgr" and p["id"] not in seen
+              seen.add(p["id"])
+              assert p["name"] and p["filename"] and p["url"].startswith(("http://", "https://"))
+              if "checksum" in p:
+                  assert re.fullmatch(r"[0-9a-f]{64}", p["checksum"])
+          icons_path = Path("site/icons.json")
+          if icons_path.exists():
+              icons = json.loads(icons_path.read_text(encoding="utf-8"))["icons"]
+              for k, v in icons.items():
+                  assert 0 < len(k.encode("utf-8")) <= 127
+                  assert len(v) <= 12288
+                  assert v.startswith(("data:image/png;base64,", "data:image/jpeg;base64,", "data:image/svg+xml;base64,"))
+          print(f"Schema validation passed ({len(cat['payloads'])} payloads)")
+          PY
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

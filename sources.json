@@ -1,0 +1,67 @@
+{
+  "name": "SAD-DAB Payloads",
+  "icons_url": "icons.json",
+  "default_include_prereleases": true,
+  "payloads": [
+    {
+      "id": "yt2k",
+      "name": "yt2k",
+      "repo": "SAD-DAB/yt2k",
+      "asset": "ytm-stream.elf",
+      "category": "Media",
+      "author": "SAD-DAB",
+      "description": "Zero-USB live audio streaming from Windows PC, Android, or browser to background PS5 games over LAN or Tailscale.",
+      "icon_key": "yt2k",
+      "icon": "https://raw.githubusercontent.com/SAD-DAB/yt2k/main/assets/yt2k-icon.png",
+      "include_prereleases": true
+    },
+    {
+      "id": "anypad-ps5-14xx",
+      "name": "AnyPad PS5 (14.xx Unofficial)",
+      "repo": "SAD-DAB/AnyPad-PS5-14xx-unofficial",
+      "asset": "*.elf",
+      "category": "Utilities",
+      "author": "SAD-DAB",
+      "description": "Unofficial unsigned rebuild of AnyPad PS5 against ps5-payload-sdk dfcd88c for PS5 14.xx.",
+      "icon_key": "anypad-ps5-14xx",
+      "icon": "https://raw.githubusercontent.com/SAD-DAB/AnyPad-PS5-14xx-unofficial/main/assets/icon0.png",
+      "include_prereleases": true
+    },
+    {
+      "id": "ps5-tailscale-14xx",
+      "name": "Tailscale (14.xx Unofficial)",
+      "repo": "SAD-DAB/ps5-tailscale-14.xx",
+      "asset": "tailscale-*.elf",
+      "category": "Networking",
+      "author": "SAD-DAB",
+      "description": "Unofficial Tailscale rebuild for jailbroken PS5 14.xx to reach your console over your tailnet for Remote Play and Moonlight/Sunshine.",
+      "icon_key": "ps5-tailscale-14xx",
+      "icon": "https://raw.githubusercontent.com/SAD-DAB/ps5-tailscale-14.xx/main/appicon/icon0.png",
+      "include_prereleases": true
+    },
+    {
+      "id": "kstuff-ng-14xx",
+      "name": "ElKerninoStuff (kstuff-ng 14.xx)",
+      "repo": "Fenix46/kstuff-ng-14.xx",
+      "asset": "kstuff.elf",
+      "category": "System",
+      "author": "Fenix46",
+      "description": "PS5 14.xx continuation of kstuff-ng for FPKG support, FSELF loading, and integrated rest-mode handling.",
+      "icon_key": "kstuff-ng-14xx",
+      "icon": "icons/kstuff-ng-14xx.svg",
+      "include_prereleases": true
+    },
+    {
+      "id": "elnino-autoloader",
+      "name": "ElNino Autoloader (eymenhuda Fork)",
+      "repo": "eymenhuda/elnino-autoloader",
+      "asset": "eymenhuda-elninoautoloader.elf",
+      "category": "Exploits & Loaders",
+      "author": "eymenhuda",
+      "description": "Offline ElNino WebKit homescreen autoloader installer for PS5 14.00-14.42 with Payload Manager handoff.",
+      "icon_key": "elnino-autoloader",
+      "icon": "https://raw.githubusercontent.com/eymenhuda/elnino-autoloader/main/assets/icon.svg",
+      "include_prereleases": true
+    }
+  ]
+}
