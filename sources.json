@@ -62,6 +62,18 @@
       "icon_key": "elnino-autoloader",
       "icon": "https://raw.githubusercontent.com/eymenhuda/elnino-autoloader/main/assets/icon.svg",
       "include_prereleases": true
+    },
+    {
+      "id": "echostretch-kstuff-ng-14xx",
+      "name": "kstuff-ng 14.xx (EchoStretch)",
+      "repo": "EchoStretch/kstuff-ng",
+      "asset": "kstuff-*14*.elf",
+      "category": "System",
+      "author": "EchoStretch",
+      "description": "Next-generation PS5 kstuff-ng payload (14.xx build) by EchoStretch for FPKG support, FSELF loading, and integrated rest-mode handling.",
+      "icon_key": "echostretch-kstuff-ng-14xx",
+      "icon": "icons/echostretch-kstuff-ng-14xx.svg",
+      "include_prereleases": true
     }
   ]
 }

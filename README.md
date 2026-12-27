@@ -25,6 +25,7 @@ Whenever any tracked repo publishes a new release (including **pre-releases**), 
 | **Tailscale (14.xx Unofficial)** | `SAD-DAB/ps5-tailscale-14.xx` | `tailscale-*.elf` | Networking |
 | **ElKerninoStuff (kstuff-ng 14.xx)** | `Fenix46/kstuff-ng-14.xx` | `kstuff.elf` | System |
 | **ElNino Autoloader (eymenhuda Fork)** | `eymenhuda/elnino-autoloader` | `eymenhuda-elninoautoloader.elf` | Exploits & Loaders |
+| **kstuff-ng 14.xx (EchoStretch)** | `EchoStretch/kstuff-ng` | `kstuff-*14*.elf` | System |
 
 ## Manually Add a New Payload
 
