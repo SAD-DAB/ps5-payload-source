@@ -14,7 +14,7 @@ https://sad-dab.github.io/ps5-payload-source/payloads.json
 2. Go to **Settings** (gear icon) → **Manage Sources** *(enable **Multiple Payload Sources** if shown in your version)*.
 3. Click **Add Source**, paste the URL above, and confirm.
 
-Whenever any tracked repo publishes a new release (including **pre-releases**), GitHub Actions rebuilds `payloads.json` and `icons.json` automatically every **6 hours** — and immediately whenever you edit `sources.json` or trigger the workflow manually.
+Whenever any tracked repo publishes a new release (including **pre-releases**), GitHub Actions rebuilds `payloads.json` and `icons.json` automatically every **10 minutes** — and immediately whenever you edit `sources.json` or trigger the workflow manually.
 
 ## Included Starter Payloads
 
@@ -77,7 +77,7 @@ If `checksum` is omitted, the workflow downloads the binary to calculate its SHA
 
 ## Trigger an Immediate Update
 
-Open **Actions → Update PS5 Payload Catalog → Run workflow** to refresh on demand instead of waiting for the 6-hour schedule.
+Open **Actions → Update PS5 Payload Catalog → Run workflow** to refresh on demand instead of waiting for the 10-minute schedule.
 
 ## License & Notes
 
