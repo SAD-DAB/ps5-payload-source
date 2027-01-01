@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17142e"/>
+      <stop offset="100%" stop-color="#0b1020"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4fb8"/>
+      <stop offset="50%" stop-color="#965aff"/>
+      <stop offset="100%" stop-color="#3fe0ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <rect x="3" y="3" width="122" height="122" rx="25" fill="none" stroke="url(#neon)" stroke-opacity="0.75" stroke-width="3"/>
+  <rect x="20" y="28" width="44" height="44" rx="10" fill="none" stroke="#ff4fb8" stroke-width="5" stroke-opacity="0.85"/>
+  <rect x="42" y="28" width="44" height="44" rx="10" fill="#17142e" stroke="#965aff" stroke-width="5" stroke-dasharray="9 6"/>
+  <rect x="64" y="28" width="44" height="44" rx="10" fill="#10182b" stroke="#3fe0ff" stroke-width="5"/>
+  <path d="M77 50 L87 50 M83 44 L89 50 L83 56" fill="none" stroke="#3fe0ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20" y="88" width="88" height="24" rx="12" fill="#1b1c36" stroke="url(#neon)" stroke-opacity="0.7" stroke-width="2"/>
+  <text x="64" y="105" font-family="Arial,Helvetica,sans-serif" font-size="13.5" font-weight="bold" fill="#f1f5f9" text-anchor="middle" letter-spacing="1">LSFG 4</text>
+</svg>

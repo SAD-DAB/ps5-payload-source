@@ -26,6 +26,7 @@ Whenever any tracked repo publishes a new release (including **pre-releases**), 
 | **ElKerninoStuff (kstuff-ng 14.xx)** | `Fenix46/kstuff-ng-14.xx` | `kstuff.elf` | System |
 | **ElNino Autoloader (eymenhuda Fork)** | `eymenhuda/elnino-autoloader` | `eymenhuda-elninoautoloader.elf` | Exploits & Loaders |
 | **kstuff-ng 14.xx (EchoStretch)** | `EchoStretch/kstuff-ng` | `kstuff-*14*.elf` | System |
+| **FGNG (LSFG 4.0)** | `Swordpdf/ps5-fgng` | `ps5-fg-ng-*-lsfg4.elf` | Graphics |
 
 ## Manually Add a New Payload
 

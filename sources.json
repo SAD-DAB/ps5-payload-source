@@ -74,6 +74,18 @@
       "icon_key": "echostretch-kstuff-ng-14xx",
       "icon": "icons/echostretch-kstuff-ng-14xx.svg",
       "include_prereleases": true
+    },
+    {
+      "id": "ps5-fgng-lsfg4",
+      "name": "FGNG (LSFG 4.0)",
+      "repo": "Swordpdf/ps5-fgng",
+      "asset": "ps5-fg-ng-*-lsfg4.elf",
+      "category": "Graphics",
+      "author": "Swordpdf",
+      "description": "FrameGen NextGeneration (LSFG 4.0 build) for PS5 and PS5 Pro: 30→60, 40→120, and 60→120 frame generation with in-game menu and phone web UI.",
+      "icon_key": "ps5-fgng-lsfg4",
+      "icon": "icons/ps5-fgng-lsfg4.svg",
+      "include_prereleases": true
     }
   ]
 }
